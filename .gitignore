@@ -1,0 +1,37 @@
+# ========================================
+# FRONTEND (Vue.js)
+# ========================================
+NeuroZen-app-web-frontend-main/node_modules/
+NeuroZen-app-web-frontend-main/dist/
+NeuroZen-app-web-frontend-main/.env.local
+NeuroZen-app-web-frontend-main/.env.*.local
+NeuroZen-app-web-frontend-main/.firebase/
+NeuroZen-app-web-frontend-main/.cache/
+
+# ========================================
+# BACKEND (.NET 9)
+# ========================================
+neurozen-back-main/bin/
+neurozen-back-main/obj/
+neurozen-back-main/.vs/
+neurozen-back-main/.vscode/
+neurozen-back-main/.idea/
+neurozen-back-main/*.user
+neurozen-back-main/*.suo
+neurozen-back-main/*.db
+neurozen-back-main/*.db-shm
+neurozen-back-main/*.db-wal
+neurozen-back-main/neurozen.API/bin/
+neurozen-back-main/neurozen.API/obj/
+neurozen-back-main/neurozen.API/appsettings.Development.json
+neurozen-back-main/neurozen.API/appsettings.Production.json
+neurozen-back-main/*.pfx
+neurozen-back-main/*.key
+neurozen-back-main/build_log.txt
+
+# ========================================
+# OS
+# ========================================
+.DS_Store
+Thumbs.db
+*.log

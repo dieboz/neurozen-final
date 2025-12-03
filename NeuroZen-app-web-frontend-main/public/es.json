@@ -1,0 +1,655 @@
+{
+  "app": {
+    "name": "NeuroZen",
+    "tagline": "Tu bienestar mental es nuestra prioridad"
+  },
+  "navigation": {
+    "dashboard": "Inicio",
+    "stress": "Gestión de Estrés",
+    "professionals": "Profesionales",
+    "subscriptions": "Suscripciones",
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "logout": "Cerrar Sesión",
+    "login": "Iniciar Sesión",
+    "register": "Registrarse"
+  },
+  "header": {
+    "notifications": "Notificaciones",
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "help": "Ayuda",
+    "logout": "Cerrar Sesión",
+    "language": "Idioma"
+  },
+  "footer": {
+    "company": "NeuroZen",
+    "description": "Plataforma líder en gestión del estrés y bienestar mental",
+    "links": {
+      "about": "Acerca de",
+      "contact": "Contacto",
+      "privacy": "Privacidad",
+      "terms": "Términos",
+      "support": "Soporte",
+      "blog": "Blog"
+    },
+    "contact": {
+      "title": "Contacto",
+      "email": "info{'@'}neurozen.com",
+      "phone": "+1 (555) 123-4567",
+      "address": "123 Wellness St, Health City, HC 12345"
+    },
+    "social": {
+      "title": "Síguenos",
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "instagram": "Instagram",
+      "linkedin": "LinkedIn"
+    },
+    "copyright": "© 2025 NeuroZen. Todos los derechos reservados."
+  },
+  "onboarding": {
+    "steps": {
+      "welcome": "¡Bienvenido a NeuroZen!",
+      "welcomeDescription": "Tu plataforma de bienestar mental y gestión del estrés",
+      "profile": "Configura tu Perfil",
+      "profileDescription": "Personaliza tu experiencia según tus necesidades",
+      "preferences": "Establece tus Preferencias",
+      "preferencesDescription": "Configura notificaciones y opciones de privacidad",
+      "ready": "¡Todo Listo!",
+      "readyDescription": "Comienza tu viaje hacia el bienestar mental"
+    },
+    "buttons": {
+      "getStarted": "Comenzar",
+      "next": "Siguiente",
+      "skip": "Omitir",
+      "finish": "Ir al Login"
+    }
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "welcome": "Bienvenido de vuelta",
+    "quickActions": {
+      "title": "Acciones Rápidas",
+      "bookSession": "Reservar Sesión",
+      "viewProfile": "Ver Perfil",
+      "settings": "Configuración",
+      "stressLevel": "Nivel de Estrés",
+      "breathingExercise": "Ejercicio de Respiración",
+      "activeBreaks": "Pausas Activas"
+    },
+    "stats": {
+      "title": "Estadísticas",
+      "todayStress": "Estrés de Hoy",
+      "weeklyAverage": "Promedio Semanal",
+      "sessionsCompleted": "Sesiones Completadas",
+      "streakDays": "Días Consecutivos"
+    },
+    "periods": {
+      "day": "Día",
+      "week": "Semana",
+      "month": "Mes",
+      "week1": "Sem 1",
+      "week2": "Sem 2", 
+      "week3": "Sem 3",
+      "week4": "Sem 4"
+    },
+    "periodTexts": {
+      "day": "Últimas 24 horas",
+      "week": "Últimos 7 días",
+      "month": "Último mes"
+    },
+    "chart": {
+      "stressLevel": "Nivel de Estrés",
+      "stressLevelShort": "Estrés",
+      "averageStress": "Promedio de Estrés",
+      "peakStressHours": "Horas Pico de Estrés"
+    },
+    "stressLevels": {
+      "veryLow": "Muy Bajo",
+      "low": "Bajo",
+      "moderate": "Moderado",
+      "high": "Alto",
+      "veryHigh": "Muy Alto"
+    },
+    "tools": {
+      "title": "Herramientas de Manejo del Estrés",
+      "registerTrigger": {
+        "title": "Registrar Desencadenante",
+        "description": "Identifica situaciones que generan estrés"
+      },
+      "activeBreaks": {
+        "title": "Pausas Activas",
+        "description": "Configura descansos regulares"
+      },
+      "breathingSession": {
+        "title": "Sesión de Respiración",
+        "description": "Ejercicios de respiración guiada"
+      },
+      "resourceLibrary": {
+        "title": "Biblioteca de Recursos",
+        "description": "Audio, videos y artículos"
+      },
+      "bookSession": {
+        "title": "Reservar Sesión",
+        "description": "Agendar cita con profesional"
+      },
+      "myProfile": {
+        "title": "Mi Perfil",
+        "description": "Gestiona tu información personal"
+      },
+      "settings": {
+        "title": "Configuración",
+        "description": "Ajustes de la aplicación"
+      }
+    },
+    "insights": {
+      "decreased": "En el período seleccionado, tus niveles de estrés han sido {percentage}% más bajos en comparación con el período anterior. Tus horas pico de estrés se mantienen constantes, generalmente entre las {peakHours}. Considera incorporar técnicas de relajación durante estos momentos para gestionar el estrés de forma eficaz.",
+      "increased": "En el período seleccionado, tus niveles de estrés han aumentado un {percentage}% en comparación con el período anterior. Te recomendamos prestar especial atención a las {peakHours}, que son tus horas pico de estrés. Considera contactar con un profesional para obtener apoyo adicional."
+    },
+    "errors": {
+      "loadingData": "Error al cargar los datos del dashboard: {error}",
+      "updatingData": "Error al actualizar los datos: {error}"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Iniciar Sesión",
+      "email": "Correo Electrónico",
+      "password": "Contraseña",
+      "submit": "Iniciar Sesión",
+      "submitting": "Iniciando sesión...",
+      "forgotPassword": "¿Olvidaste tu contraseña?",
+      "noAccount": "¿No tienes una cuenta?",
+      "signUp": "Regístrate aquí",
+      "rememberMe": "Recordarme",
+      "welcomeBack": "Bienvenido de vuelta",
+      "emailPlaceholder": "Correo electrónico",
+      "passwordPlaceholder": "Contraseña"
+    },
+    "register": {
+      "title": "Crear Cuenta",
+      "name": "Nombre Completo",
+      "email": "Correo Electrónico",
+      "password": "Contraseña",
+      "confirmPassword": "Confirmar Contraseña",
+      "submit": "Crear Cuenta",
+      "submitting": "Creando cuenta...",
+      "hasAccount": "¿Ya tienes una cuenta?",
+      "signIn": "Inicia sesión aquí",
+      "tagline": "Crea tu cuenta para empezar a gestionar el estrés laboral.",
+      "stepProgress": "Paso {current} de {total}",
+      "namePlaceholder": "Tu Nombre Completo",
+      "emailPlaceholder": "tu{'@'}email.com",
+      "passwordPlaceholder": "••••••••"
+    }
+  },
+  "stress": {
+    "management": {
+      "title": "Gestión de Estrés",
+      "activeBreaks": "Pausas Activas",
+      "breathing": "Ejercicios de Respiración",
+      "resources": "Biblioteca de Recursos",
+      "triggers": "Registrar Desencadenantes",
+      "resourceLibrary": {
+        "title": "Biblioteca de Recursos",
+        "description": "Audio, videos y artículos",
+        "audio": "Audio",
+        "videos": "Videos",
+        "articles": "Artículos",
+        "search": "Buscar recursos...",
+        "filter": "Filtrar por tipo",
+        "all": "Todos",
+        "clearFilters": "Limpiar filtros",
+        "noResults": "No se encontraron recursos",
+        "noResultsDescription": "Intenta con otros términos de búsqueda o categorías diferentes.",
+        "resultsCount": "{count} resultado",
+        "resultsCountPlural": "{count} resultados",
+        "resultsFor": "para \"{query}\"",
+        "resultsIn": "en {category}",
+        "retry": "Reintentar",
+        "featuredResources": "Recursos Destacados",
+        "exploreByCategory": "Explorar por categoría",
+        "resources": "recursos",
+        "recentlyViewed": "Vistos Recientemente",
+        "categories": {
+          "all": "Todos",
+          "audio": "Audio",
+          "video": "Video",
+          "reading": "Lectura",
+          "exercises": "Ejercicios"
+        },
+        "items": {
+          "1": {
+            "title": "Fundamentos de Respiración Consciente",
+            "description": "Esta técnica se enfoca en la respiración profunda y consciente para calmar el sistema nervioso y reducir el estrés. Sigue la guía de la Dra. Sharma para encontrar tu ritmo y centrarte."
+          },
+          "2": {
+            "title": "Relajación Muscular Progresiva",
+            "description": "Aprende a tensar y relajar sistemáticamente diferentes grupos musculares para lograr una relajación física profunda."
+          },
+          "3": {
+            "title": "Guía de Manejo del Estrés Laboral",
+            "description": "Guía completa sobre identificación, manejo y prevención del estrés laboral. Incluye estrategias prácticas y ejemplos del mundo real."
+          },
+          "4": {
+            "title": "Ejercicios Rápidos de Escritorio",
+            "description": "Ejercicios simples que puedes hacer en tu escritorio para aliviar la tensión y aumentar la energía sin cambiarte de ropa."
+          }
+        },
+        "tags": {
+          "breathing": "Respiración",
+          "meditation": "Meditación",
+          "stress-relief": "Alivio del Estrés",
+          "relaxation": "Relajación",
+          "physical": "Físico",
+          "tension-relief": "Alivio de Tensión",
+          "workplace": "Laboral",
+          "management": "Gestión",
+          "prevention": "Prevención",
+          "exercises": "Ejercicios",
+          "desk": "Escritorio"
+        }
+      }
+    },
+    "triggers": {
+      "title": "Registrar Desencadenante de Estrés",
+      "subtitle": "Anota los detalles del evento para un mejor seguimiento.",
+      "level": "Nivel de Estrés",
+      "situation": "Situación",
+      "thoughts": "Pensamientos",
+      "physicalSymptoms": "Síntomas Físicos",
+      "save": "Guardar Registro",
+      "date": "Fecha",
+      "time": "Hora",
+      "stressLevelLabel": "Nivel de Estrés (1-10)",
+      "situationLabel": "¿Qué estaba sucediendo?",
+      "situationPlaceholder": "Describe la situación que causó el estrés...",
+      "emotionsLabel": "¿Qué emociones experimentaste?",
+      "emotionsPlaceholder": "Ansiedad, frustración, miedo, etc.",
+      "thoughtsLabel": "¿Qué pensamientos tuviste?",
+      "thoughtsPlaceholder": "Describe los pensamientos que experimentaste...",
+      "physicalSymptomsLabel": "¿Qué síntomas físicos notaste?",
+      "physicalSymptomsPlaceholder": "Tensión muscular, dolor de cabeza, sudoración, etc.",
+      "responseLabel": "¿Cómo respondiste al estrés?",
+      "responsePlaceholder": "Describe cómo manejaste la situación...",
+      "successMessage": "Desencadenante registrado exitosamente",
+      "errorMessage": "Error al guardar el registro",
+      "category": "Categoría",
+      "selectCategory": "Seleccionar categoría",
+      "categories": {
+        "meeting": "Reunión",
+        "deadline": "Plazo de entrega",
+        "interpersonalConflict": "Conflicto interpersonal",
+        "workOverload": "Sobrecarga de trabajo",
+        "technicalProblems": "Problemas técnicos",
+        "difficultClient": "Cliente difícil",
+        "organizationalChanges": "Cambios organizacionales",
+        "other": "Otro"
+      }
+    },
+    "breathing": {
+      "title": "Ejercicios de Respiración",
+      "selectExercise": "Seleccionar Ejercicio",
+      "start": "Comenzar",
+      "pause": "Pausar",
+      "stop": "Detener",
+      "inhale": "Inhalar",
+      "exhale": "Exhalar",
+      "hold": "Mantener",
+      "session": "Sesión de Respiración",
+      "exercises": "Ejercicios",
+      "availableExercises": "Ejercicios disponibles",
+      "errorLoadingExercises": "No se pudieron cargar los ejercicios de respiración",
+      "findYourCalm": "Encuentra tu calma",
+      "introDescription": "Las técnicas de respiración son una forma efectiva de reducir el estrés y la ansiedad. Selecciona un ejercicio que se adapte a tu tiempo disponible.",
+      "practiceTips": "Consejos para la práctica",
+      "tips": {
+        "posture": "Siéntate cómodamente con la espalda recta",
+        "headphones": "Usa auriculares para una mejor experiencia",
+        "eyes": "Cierra los ojos o enfoca tu mirada",
+        "silentMode": "Pon tu teléfono en modo silencioso"
+      },
+      "phases": {
+        "inhale": "Inhala",
+        "holdIn": "Mantén",
+        "exhale": "Exhala",
+        "holdOut": "Mantén"
+      },
+      "timeRemaining": "restante",
+      "resume": "Reanudar",
+      "sessionCompleted": "¡Sesión completada!",
+      "completedMessage": "Has completado tu sesión de respiración de {duration}.",
+      "howDoYouFeel": "¿Cómo te sientes?",
+      "notesOptional": "Notas (opcional)",
+      "notesPlaceholder": "¿Cómo fue tu experiencia? ¿Notaste algún cambio en tu nivel de estrés?",
+      "anotherSession": "Otra sesión",
+      "saveAndFinish": "Guardar y terminar",
+      "exitConfirmation": {
+        "title": "¿Estás seguro?",
+        "message": "Si sales ahora, perderás el progreso de la sesión actual.",
+        "cancel": "Cancelar",
+        "exit": "Salir"
+      },
+      "moodOptions": {
+        "veryStressed": "Muy estresado",
+        "stressed": "Estresado",
+        "neutral": "Neutral",
+        "relaxed": "Relajado",
+        "veryRelaxed": "Muy relajado"
+      },
+      "retry": "Reintentar"
+    },
+    "activeBreaks": {
+      "title": "Pausas Activas",
+      "configure": "Configurar",
+      "frequency": "Frecuencia",
+      "duration": "Duración",
+      "enable": "Habilitar",
+      "disable": "Deshabilitar",
+      "configuration": "Configuración",
+      "configurationSaved": "Configuración guardada exitosamente",
+      "errorLoadingConfig": "No se pudo cargar la configuración de pausas activas",
+      "errorSavingConfig": "Error al guardar la configuración",
+      "currentStatus": "Estado Actual",
+      "activeBreaksAre": "Las pausas activas están",
+      "activated": "activadas",
+      "deactivated": "desactivadas",
+      "nextBreak": "Próxima pausa:",
+      "noScheduledBreaks": "No hay pausas programadas",
+      "frequencyLabel": "Frecuencia de pausas",
+      "frequencyDescription": "Una pausa cada {minutes} minutos",
+      "durationLabel": "Duración de la pausa",
+      "workingHours": "Horario laboral",
+      "start": "Inicio",
+      "end": "Fin",
+      "workingDays": "Días laborales",
+      "todaySchedule": "Horario de hoy",
+      "weeklyStats": "Estadísticas semanales",
+      "breaksCompleted": "Pausas completadas",
+      "compliance": "Cumplimiento",
+      "breakTime": "Tiempo de pausas",
+      "retry": "Reintentar",
+      "frequencyOptions": {
+        "30": "30 min",
+        "45": "45 min",
+        "60": "1 hora",
+        "90": "1.5 horas",
+        "120": "2 horas"
+      },
+      "durationOptions": {
+        "3": "3 min",
+        "5": "5 min",
+        "10": "10 min",
+        "15": "15 min"
+      },
+      "weekDays": {
+        "monday": "L",
+        "tuesday": "M",
+        "wednesday": "X",
+        "thursday": "J",
+        "friday": "V",
+        "saturday": "S",
+        "sunday": "D"
+      }
+    }
+  },
+  "professionals": {
+    "title": "Conexión Profesional",
+    "bookSession": "Reservar Sesión",
+    "findTherapist": "Encontrar Terapeuta",
+    "myAppointments": "Mis Citas",
+    "booking": {
+      "title": "Reservar Sesión",
+      "selectDate": "Seleccionar Fecha",
+      "selectTime": "Seleccionar Hora",
+      "selectProfessional": "Seleccionar Profesional",
+      "sessionType": "Tipo de Sesión",
+      "confirm": "Confirmar Reserva",
+      "summary": "Resumen de la Reserva"
+    }
+  },
+  "profile": {
+    "title": "Perfil de Usuario",
+    "personal": "Información Personal",
+    "stats": "Estadísticas",
+    "preferences": "Preferencias",
+    "emergency": "Contactos de Emergencia",
+    "edit": "Editar",
+    "save": "Guardar",
+    "cancel": "Cancelar"
+  },
+  "settings": {
+    "title": "Configuración",
+    "general": "General",
+    "notifications": "Notificaciones",
+    "privacy": "Privacidad",
+    "about": "Acerca de",
+    "language": "Idioma",
+    "theme": "Tema",
+    "save": "Guardar Cambios",
+    "generalConfiguration": "Configuración General",
+    "advancedConfiguration": "Configuración Avanzada",
+    "configurationSaved": "Configuración guardada"
+  },
+  "payment": {
+    "confirmation": {
+      "title": "Confirmación de Pago",
+      "success": "Pago Exitoso",
+      "details": "Detalles del Pago",
+      "receipt": "Recibo",
+      "nextSteps": "Próximos Pasos"
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "close": "Cerrar",
+    "submit": "Enviar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "view": "Ver",
+    "download": "Descargar",
+    "upload": "Subir",
+    "yes": "Sí",
+    "no": "No",
+    "retry": "Reintentar",
+    "saving": "Guardando...",
+    "loadingConfiguration": "Cargando configuración...",
+    "loadingExercises": "Cargando ejercicios...",
+    "loadingResources": "Cargando recursos...",
+    "loadingResource": "Cargando recurso...",
+    "loadingAppointment": "Cargando información de la cita...",
+    "errorLoading": "Error al cargar",
+    "errorLoadingContent": "Error al cargar el contenido: {error}",
+    "errorLoadingWelcomeContent": "Error al cargar el contenido de bienvenida: {error}",
+    "errorLoadingTherapists": "Error al cargar los terapeutas: {error}",
+    "errorLoadingTherapistInfo": "Error al cargar la información del terapeuta: {error}",
+    "errorBookingAppointment": "Error al reservar la cita: {error}",
+    "errorRegisteringTrigger": "Error al registrar el desencadenante: {error}",
+    "errorSavingConfiguration": "Error al guardar la configuración",
+    "errorConfirmingAppointment": "Error al confirmar la cita. Por favor intenta nuevamente.",
+    "errorBookingAppointmentGeneric": "Error al reservar la cita. Por favor, inténtalo de nuevo.",
+    "days": {
+      "monday": "Lun",
+      "tuesday": "Mar",
+      "wednesday": "Mié",
+      "thursday": "Jue",
+      "friday": "Vie",
+      "saturday": "Sáb",
+      "sunday": "Dom",
+      "Sem 1": "Sem 1",
+      "Sem 2": "Sem 2",
+      "Sem 3": "Sem 3",
+      "Sem 4": "Sem 4"
+    }
+  },
+  "userProfile": {
+    "title": "Mi Perfil",
+    "memberSince": "Miembro desde",
+    "sessions": "Sesiones",
+    "streakDays": "Días seguidos",
+    "stressReduction": "Reducción estrés",
+    "personalInfo": {
+      "title": "Información Personal",
+      "email": "Email",
+      "phone": "Teléfono",
+      "birthDate": "Fecha de Nacimiento",
+      "gender": "Género",
+      "genderOptions": {
+        "select": "Seleccionar",
+        "male": "Masculino",
+        "female": "Femenino",
+        "other": "Otro",
+        "preferNotToSay": "Prefiero no decir"
+      }
+    },
+    "healthInfo": {
+      "title": "Información de Salud",
+      "medicalConditions": "Condiciones médicas actuales",
+      "medicalConditionsPlaceholder": "Describe cualquier condición médica relevante...",
+      "medications": "Medicamentos actuales",
+      "medicationsPlaceholder": "Lista los medicamentos que tomas actualmente...",
+      "stressLevel": "Nivel de estrés actual (1-10)"
+    },
+    "preferences": {
+      "title": "Preferencias",
+      "notifications": {
+        "title": "Notificaciones",
+        "sessionReminders": "Recordatorios de sesiones",
+        "breathingReminders": "Recordatorios de respiración",
+        "weeklyUpdates": "Actualizaciones semanales"
+      },
+      "privacy": {
+        "title": "Privacidad",
+        "publicProfile": "Perfil público",
+        "shareProgress": "Compartir progreso"
+      },
+      "sessions": {
+        "title": "Sesiones",
+        "preferredDuration": "Duración preferida",
+        "preferredMode": "Modalidad preferida",
+        "durations": {
+          "30": "30 minutos",
+          "45": "45 minutos",
+          "60": "60 minutos",
+          "90": "90 minutos"
+        },
+        "modes": {
+          "video": "Videollamada",
+          "audio": "Solo audio",
+          "chat": "Chat de texto"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "title": "Contactos de Emergencia",
+      "name": "Nombre",
+      "relationship": "Relación",
+      "phone": "Teléfono",
+      "addContact": "Agregar contacto",
+      "removeContact": "Eliminar contacto"
+    },
+    "accountActions": {
+      "title": "Acciones de Cuenta",
+      "changePassword": "Cambiar Contraseña",
+      "downloadData": "Descargar mis datos",
+      "deleteAccount": "Eliminar cuenta"
+    },
+    "actions": {
+      "saveChanges": "Guardar Cambios",
+      "saving": "Guardando...",
+      "successMessage": "Perfil actualizado exitosamente",
+      "errorMessage": "Error al guardar los cambios",
+      "changePasswordNotImplemented": "Funcionalidad de cambio de contraseña - Por implementar",
+      "deleteAccountConfirm": "¿Estás seguro de que quieres eliminar tu cuenta? Esta acción no se puede deshacer.",
+      "deleteAccountDoubleConfirm": "Esta acción eliminará permanentemente todos tus datos. ¿Continuar?",
+      "deleteAccountNotImplemented": "Funcionalidad de eliminación de cuenta - Por implementar"
+    },
+    "loading": "Cargando perfil..."
+  },
+  "subscriptions": {
+    "plans": {
+      "title": "Elige tu plan",
+      "description": "Encuentra el plan perfecto para tus necesidades",
+      "subtitle": "Tu bienestar mental merece opciones flexibles. Elige el plan que mejor se acomode a tus necesidades y empieza a crear un balance entre el trabajo y tu salud.",
+      "getplan": "Obtener plan",
+      "basic": {
+        "name": "Básico",
+        "price": "Gratis",
+        "subtitle": "Empieza tu travesía sin compromiso."
+      },
+      "advanced": {
+        "name": "Avanzado",
+        "price": "$5.82",
+        "subtitle": "Asesoramiento diario para un bienestar duradero."
+      },
+      "professional": {
+        "name": "Profesional (Zen+)",
+        "price": "$17.53",
+        "subtitle": "Asistencia completa con asesoramiento experto."
+      },
+      "feature": {
+        "1": "Cuestionario de salud y test de estrés",
+        "2": "Evaluación semanal de estrés",
+        "3": "Panel básico de estrés",
+        "4": "Seguimiento manual de síntomas",
+        "5": "Acceso limitado a artículos y videos",
+        "6": "Recordatorios básicos de ergonomía",
+        "7": "Todo en Básico",
+        "8": "Análisis biométrico de estrés",
+        "9": "Recomendaciones personalizadas",
+        "10": "Respiración guiada y ejercicios",
+        "11": "Pausas activas y recordatorios inteligentes",
+        "12": "Informes de progreso descargables",
+        "13": "Acceso completo a todos los recursos",
+        "14": "Soporte por chat",
+        "15": "Todo en Avanzado",
+        "16": "Acceso a psicólogos certificados",
+        "17": "Sesiones de terapia en línea",
+        "18": "Grupos de apoyo y desafíos de bienestar",
+        "19": "Análisis de carga de trabajo y estrés",
+        "20": "Panel corporativo e informes",
+        "21": "Soporte prioritario"
+      }
+    },
+    "purchase": {
+      "title": "Completa tu compra",
+      "description": "Estás a un paso de mejorar tu bienestar con NeuroZen",
+      "plan": "Plan seleccionado",
+      "price": "Precio",
+      "perMonth": "por mes",
+      "paymentInfo": "Información de pago",
+      "cardInfo": "Información de tarjeta",
+      "securePayment": "Pago seguro y encriptado",
+      "backToPlans": "Volver a planes",
+      "notSpecified": "Plan no especificado",
+      "success": "¡Compra realizada con éxito!",
+      "redirecting": "Redirigiendo a la página principal...",
+      "form": {
+        "name": "Nombre completo",
+        "namePlaceholder": "Juan Pérez",
+        "lastName": "Apellido",
+        "lastNamePlaceholder": "Pérez",
+        "email": "Correo electrónico",
+        "emailPlaceholder": "tu{'@'}email.com",
+        "card": "Número de tarjeta",
+        "cardPlaceholder": "1234 5678 9012 3456",
+        "expiry": "Fecha de vencimiento",
+        "expiryPlaceholder": "MM/AA",
+        "cvv": "CVV",
+        "cvvPlaceholder": "123",
+        "submit": "Confirmar compra"
+      }
+    }
+  }
+}

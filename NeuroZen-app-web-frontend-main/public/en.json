@@ -1,0 +1,655 @@
+{
+  "app": {
+    "name": "NeuroZen",
+    "tagline": "Your mental wellness is our priority"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "stress": "Stress Management",
+    "professionals": "Professionals",
+    "subscriptions": "Subscriptions",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register"
+  },
+  "header": {
+    "notifications": "Notifications",
+    "profile": "Profile",
+    "settings": "Settings",
+    "help": "Help",
+    "logout": "Logout",
+    "language": "Language"
+  },
+  "footer": {
+    "company": "NeuroZen",
+    "description": "Leading platform for stress management and mental wellness",
+    "links": {
+      "about": "About",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "support": "Support",
+      "blog": "Blog"
+    },
+    "contact": {
+      "title": "Contact",
+      "email": "info{'@'}neurozen.com",
+      "phone": "+1 (555) 123-4567",
+      "address": "123 Wellness St, Health City, HC 12345"
+    },
+    "social": {
+      "title": "Follow Us",
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "instagram": "Instagram",
+      "linkedin": "LinkedIn"
+    },
+    "copyright": "© 2025 NeuroZen. All rights reserved."
+  },
+  "onboarding": {
+    "steps": {
+      "welcome": "Welcome to NeuroZen!",
+      "welcomeDescription": "Your mental wellness and stress management platform",
+      "profile": "Set Up Your Profile",
+      "profileDescription": "Customize your experience according to your needs",
+      "preferences": "Set Your Preferences",
+      "preferencesDescription": "Configure notifications and privacy options",
+      "ready": "All Set!",
+      "readyDescription": "Start your journey to mental wellness"
+    },
+    "buttons": {
+      "getStarted": "Get Started",
+      "next": "Next",
+      "skip": "Skip",
+      "finish": "Go to Login"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back",
+    "quickActions": {
+      "title": "Quick Actions",
+      "bookSession": "Book Session",
+      "viewProfile": "View Profile",
+      "settings": "Settings",
+      "stressLevel": "Stress Level",
+      "breathingExercise": "Breathing Exercise",
+      "activeBreaks": "Active Breaks"
+    },
+    "stats": {
+      "title": "Statistics",
+      "todayStress": "Today's Stress",
+      "weeklyAverage": "Weekly Average",
+      "sessionsCompleted": "Sessions Completed",
+      "streakDays": "Streak Days"
+    },
+    "periods": {
+      "day": "Day",
+      "week": "Week",
+      "month": "Month",
+      "week1": "Week 1",
+      "week2": "Week 2", 
+      "week3": "Week 3",
+      "week4": "Week 4"
+    },
+    "periodTexts": {
+      "day": "Last 24 hours",
+      "week": "Last 7 days",
+      "month": "Last month"
+    },
+    "chart": {
+      "stressLevel": "Stress Level",
+      "stressLevelShort": "Stress",
+      "averageStress": "Average Stress",
+      "peakStressHours": "Peak Stress Hours"
+    },
+    "stressLevels": {
+      "veryLow": "Very Low",
+      "low": "Low",
+      "moderate": "Moderate",
+      "high": "High",
+      "veryHigh": "Very High"
+    },
+    "tools": {
+      "title": "Stress Management Tools",
+      "registerTrigger": {
+        "title": "Register Trigger",
+        "description": "Identify situations that generate stress"
+      },
+      "activeBreaks": {
+        "title": "Active Breaks",
+        "description": "Set up regular breaks"
+      },
+      "breathingSession": {
+        "title": "Breathing Session",
+        "description": "Guided breathing exercises"
+      },
+      "resourceLibrary": {
+        "title": "Resource Library",
+        "description": "Audio, videos and articles"
+      },
+      "bookSession": {
+        "title": "Book Session",
+        "description": "Schedule appointment with professional"
+      },
+      "myProfile": {
+        "title": "My Profile",
+        "description": "Manage your personal information"
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "Application settings"
+      }
+    },
+    "insights": {
+      "decreased": "In the selected period, your stress levels have been {percentage}% lower compared to the previous period. Your peak stress hours remain constant, generally between {peakHours}. Consider incorporating relaxation techniques during these moments to manage stress effectively.",
+      "increased": "In the selected period, your stress levels have increased by {percentage}% compared to the previous period. We recommend paying special attention to {peakHours}, which are your peak stress hours. Consider contacting a professional for additional support."
+    },
+    "errors": {
+      "loadingData": "Error loading dashboard data: {error}",
+      "updatingData": "Error updating data: {error}"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "submitting": "Logging in...",
+      "forgotPassword": "Forgot your password?",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up here",
+      "rememberMe": "Remember me",
+      "welcomeBack": "Welcome back",
+      "emailPlaceholder": "Email address",
+      "passwordPlaceholder": "Password"
+    },
+    "register": {
+      "title": "Create Account",
+      "name": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "submit": "Create Account",
+      "submitting": "Creating account...",
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign in here",
+      "tagline": "Create your account to start managing work stress.",
+      "stepProgress": "Step {current} of {total}",
+      "namePlaceholder": "Your Full Name",
+      "emailPlaceholder": "your{'@'}email.com",
+      "passwordPlaceholder": "••••••••"
+    }
+  },
+  "stress": {
+    "management": {
+      "title": "Stress Management",
+      "activeBreaks": "Active Breaks",
+      "breathing": "Breathing Exercises",
+      "resources": "Resource Library",
+      "triggers": "Register Triggers",
+      "resourceLibrary": {
+        "title": "Resource Library",
+        "description": "Audio, videos and articles",
+        "audio": "Audio",
+        "videos": "Videos",
+        "articles": "Articles",
+        "search": "Search resources...",
+        "filter": "Filter by type",
+        "all": "All",
+        "clearFilters": "Clear filters",
+        "noResults": "No resources found",
+        "noResultsDescription": "Try different search terms or categories.",
+        "resultsCount": "{count} result",
+        "resultsCountPlural": "{count} results",
+        "resultsFor": "for \"{query}\"",
+        "resultsIn": "in {category}",
+        "retry": "Retry",
+        "featuredResources": "Featured Resources",
+        "exploreByCategory": "Explore by category",
+        "resources": "resources",
+        "recentlyViewed": "Recently Viewed",
+        "categories": {
+          "all": "All",
+          "audio": "Audio",
+          "video": "Video",
+          "reading": "Reading",
+          "exercises": "Exercises"
+        },
+        "items": {
+          "1": {
+            "title": "Mindful Breathing Basics",
+            "description": "This technique focuses on deep, conscious breathing to calm the nervous system and reduce stress. Follow Dr. Sharma's guidance to find your rhythm and center yourself."
+          },
+          "2": {
+            "title": "Progressive Muscle Relaxation",
+            "description": "Learn to systematically tense and relax different muscle groups to achieve deep physical relaxation."
+          },
+          "3": {
+            "title": "Workplace Stress Management Guide",
+            "description": "Comprehensive guide on identifying, managing, and preventing workplace stress. Includes practical strategies and real-world examples."
+          },
+          "4": {
+            "title": "Quick Desk Exercises",
+            "description": "Simple exercises you can do at your desk to relieve tension and boost energy without changing clothes."
+          }
+        },
+        "tags": {
+          "breathing": "Breathing",
+          "meditation": "Meditation",
+          "stress-relief": "Stress Relief",
+          "relaxation": "Relaxation",
+          "physical": "Physical",
+          "tension-relief": "Tension Relief",
+          "workplace": "Workplace",
+          "management": "Management",
+          "prevention": "Prevention",
+          "exercises": "Exercises",
+          "desk": "Desk"
+        }
+      }
+    },
+    "triggers": {
+      "title": "Register Stress Trigger",
+      "subtitle": "Record event details for better tracking.",
+      "level": "Stress Level",
+      "situation": "Situation",
+      "thoughts": "Thoughts",
+      "physicalSymptoms": "Physical Symptoms",
+      "save": "Save Record",
+      "date": "Date",
+      "time": "Time",
+      "stressLevelLabel": "Stress Level (1-10)",
+      "situationLabel": "What was happening?",
+      "situationPlaceholder": "Describe the situation that caused stress...",
+      "emotionsLabel": "What emotions did you experience?",
+      "emotionsPlaceholder": "Anxiety, frustration, fear, etc.",
+      "thoughtsLabel": "What thoughts did you have?",
+      "thoughtsPlaceholder": "Describe the thoughts you experienced...",
+      "physicalSymptomsLabel": "What physical symptoms did you notice?",
+      "physicalSymptomsPlaceholder": "Muscle tension, headache, sweating, etc.",
+      "responseLabel": "How did you respond to stress?",
+      "responsePlaceholder": "Describe how you handled the situation...",
+      "successMessage": "Trigger registered successfully",
+      "errorMessage": "Error saving the record",
+      "category": "Category",
+      "selectCategory": "Select category",
+      "categories": {
+        "meeting": "Meeting",
+        "deadline": "Deadline",
+        "interpersonalConflict": "Interpersonal conflict",
+        "workOverload": "Work overload",
+        "technicalProblems": "Technical problems",
+        "difficultClient": "Difficult client",
+        "organizationalChanges": "Organizational changes",
+        "other": "Other"
+      }
+    },
+    "breathing": {
+      "title": "Breathing Exercises",
+      "selectExercise": "Select Exercise",
+      "start": "Start",
+      "pause": "Pause",
+      "stop": "Stop",
+      "inhale": "Inhale",
+      "exhale": "Exhale",
+      "hold": "Hold",
+      "session": "Breathing Session",
+      "exercises": "Exercises",
+      "availableExercises": "Available exercises",
+      "errorLoadingExercises": "Could not load breathing exercises",
+      "findYourCalm": "Find your calm",
+      "introDescription": "Breathing techniques are an effective way to reduce stress and anxiety. Select an exercise that fits your available time.",
+      "practiceTips": "Practice tips",
+      "tips": {
+        "posture": "Sit comfortably with your back straight",
+        "headphones": "Use headphones for a better experience",
+        "eyes": "Close your eyes or focus your gaze",
+        "silentMode": "Put your phone on silent mode"
+      },
+      "phases": {
+        "inhale": "Inhale",
+        "holdIn": "Hold",
+        "exhale": "Exhale",
+        "holdOut": "Hold"
+      },
+      "timeRemaining": "remaining",
+      "resume": "Resume",
+      "sessionCompleted": "Session completed!",
+      "completedMessage": "You have completed your {duration} breathing session.",
+      "howDoYouFeel": "How do you feel?",
+      "notesOptional": "Notes (optional)",
+      "notesPlaceholder": "How was your experience? Did you notice any change in your stress level?",
+      "anotherSession": "Another session",
+      "saveAndFinish": "Save and finish",
+      "exitConfirmation": {
+        "title": "Are you sure?",
+        "message": "If you exit now, you will lose the progress of the current session.",
+        "cancel": "Cancel",
+        "exit": "Exit"
+      },
+      "moodOptions": {
+        "veryStressed": "Very stressed",
+        "stressed": "Stressed",
+        "neutral": "Neutral",
+        "relaxed": "Relaxed",
+        "veryRelaxed": "Very relaxed"
+      },
+      "retry": "Retry"
+    },
+    "activeBreaks": {
+      "title": "Active Breaks",
+      "configure": "Configure",
+      "frequency": "Frequency",
+      "duration": "Duration",
+      "enable": "Enable",
+      "disable": "Disable",
+      "configuration": "Configuration",
+      "configurationSaved": "Configuration saved successfully",
+      "errorLoadingConfig": "Could not load active breaks configuration",
+      "errorSavingConfig": "Error saving configuration",
+      "currentStatus": "Current Status",
+      "activeBreaksAre": "Active breaks are",
+      "activated": "activated",
+      "deactivated": "deactivated",
+      "nextBreak": "Next break:",
+      "noScheduledBreaks": "No scheduled breaks",
+      "frequencyLabel": "Break frequency",
+      "frequencyDescription": "One break every {minutes} minutes",
+      "durationLabel": "Break duration",
+      "workingHours": "Working hours",
+      "start": "Start",
+      "end": "End",
+      "workingDays": "Working days",
+      "todaySchedule": "Today's Schedule",
+      "weeklyStats": "Weekly Statistics",
+      "breaksCompleted": "Completed breaks",
+      "compliance": "Compliance",
+      "breakTime": "Break time",
+      "retry": "Retry",
+      "frequencyOptions": {
+        "30": "30 min",
+        "45": "45 min",
+        "60": "1 hour",
+        "90": "1.5 hours",
+        "120": "2 hours"
+      },
+      "durationOptions": {
+        "3": "3 min",
+        "5": "5 min",
+        "10": "10 min",
+        "15": "15 min"
+      },
+      "weekDays": {
+        "monday": "M",
+        "tuesday": "T",
+        "wednesday": "W",
+        "thursday": "T",
+        "friday": "F",
+        "saturday": "S",
+        "sunday": "S"
+      }
+    }
+  },
+  "professionals": {
+    "title": "Professional Connection",
+    "bookSession": "Book Session",
+    "findTherapist": "Find Therapist",
+    "myAppointments": "My Appointments",
+    "booking": {
+      "title": "Book Session",
+      "selectDate": "Select Date",
+      "selectTime": "Select Time",
+      "selectProfessional": "Select Professional",
+      "sessionType": "Session Type",
+      "confirm": "Confirm Booking",
+      "summary": "Booking Summary"
+    }
+  },
+  "profile": {
+    "title": "User Profile",
+    "personal": "Personal Information",
+    "stats": "Statistics",
+    "preferences": "Preferences",
+    "emergency": "Emergency Contacts",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "settings": {
+    "title": "Settings",
+    "general": "General",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "about": "About",
+    "language": "Language",
+    "theme": "Theme",
+    "save": "Save Changes",
+    "generalConfiguration": "General Configuration",
+    "advancedConfiguration": "Advanced Configuration",
+    "configurationSaved": "Configuration saved"
+  },
+  "payment": {
+    "confirmation": {
+      "title": "Payment Confirmation",
+      "success": "Payment Successful",
+      "details": "Payment Details",
+      "receipt": "Receipt",
+      "nextSteps": "Next Steps"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "yes": "Yes",
+    "no": "No",
+    "retry": "Retry",
+    "saving": "Saving...",
+    "loadingConfiguration": "Loading configuration...",
+    "loadingExercises": "Loading exercises...",
+    "loadingResources": "Loading resources...",
+    "loadingResource": "Loading resource...",
+    "loadingAppointment": "Loading appointment information...",
+    "errorLoading": "Error loading",
+    "errorLoadingContent": "Error loading content: {error}",
+    "errorLoadingWelcomeContent": "Error loading welcome content: {error}",
+    "errorLoadingTherapists": "Error loading therapists: {error}",
+    "errorLoadingTherapistInfo": "Error loading therapist information: {error}",
+    "errorBookingAppointment": "Error booking appointment: {error}",
+    "errorRegisteringTrigger": "Error registering trigger: {error}",
+    "errorSavingConfiguration": "Error saving configuration",
+    "errorConfirmingAppointment": "Error confirming appointment. Please try again.",
+    "errorBookingAppointmentGeneric": "Error booking appointment. Please try again.",
+    "days": {
+      "monday": "Mon",
+      "tuesday": "Tue",
+      "wednesday": "Wed",
+      "thursday": "Thu",
+      "friday": "Fri",
+      "saturday": "Sat",
+      "sunday": "Sun",
+      "Sem 1": "Week 1",
+      "Sem 2": "Week 2",
+      "Sem 3": "Week 3",
+      "Sem 4": "Week 4"
+    }
+  },
+  "userProfile": {
+    "title": "My Profile",
+    "memberSince": "Member since",
+    "sessions": "Sessions",
+    "streakDays": "Streak days",
+    "stressReduction": "Stress reduction",
+    "personalInfo": {
+      "title": "Personal Information",
+      "email": "Email",
+      "phone": "Phone",
+      "birthDate": "Birth Date",
+      "gender": "Gender",
+      "genderOptions": {
+        "select": "Select",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "preferNotToSay": "Prefer not to say"
+      }
+    },
+    "healthInfo": {
+      "title": "Health Information",
+      "medicalConditions": "Current medical conditions",
+      "medicalConditionsPlaceholder": "Describe any relevant medical conditions...",
+      "medications": "Current medications",
+      "medicationsPlaceholder": "List the medications you are currently taking...",
+      "stressLevel": "Current stress level (1-10)"
+    },
+    "preferences": {
+      "title": "Preferences",
+      "notifications": {
+        "title": "Notifications",
+        "sessionReminders": "Session reminders",
+        "breathingReminders": "Breathing reminders",
+        "weeklyUpdates": "Weekly updates"
+      },
+      "privacy": {
+        "title": "Privacy",
+        "publicProfile": "Public profile",
+        "shareProgress": "Share progress"
+      },
+      "sessions": {
+        "title": "Sessions",
+        "preferredDuration": "Preferred duration",
+        "preferredMode": "Preferred mode",
+        "durations": {
+          "30": "30 minutes",
+          "45": "45 minutes",
+          "60": "60 minutes",
+          "90": "90 minutes"
+        },
+        "modes": {
+          "video": "Video call",
+          "audio": "Audio only",
+          "chat": "Text chat"
+        }
+      }
+    },
+    "emergencyContacts": {
+      "title": "Emergency Contacts",
+      "name": "Name",
+      "relationship": "Relationship",
+      "phone": "Phone",
+      "addContact": "Add contact",
+      "removeContact": "Remove contact"
+    },
+    "accountActions": {
+      "title": "Account Actions",
+      "changePassword": "Change Password",
+      "downloadData": "Download my data",
+      "deleteAccount": "Delete account"
+    },
+    "actions": {
+      "saveChanges": "Save Changes",
+      "saving": "Saving...",
+      "successMessage": "Profile updated successfully",
+      "errorMessage": "Error saving changes",
+      "changePasswordNotImplemented": "Change password functionality - To be implemented",
+      "deleteAccountConfirm": "Are you sure you want to delete your account? This action cannot be undone.",
+      "deleteAccountDoubleConfirm": "This action will permanently delete all your data. Continue?",
+      "deleteAccountNotImplemented": "Account deletion functionality - To be implemented"
+    },
+    "loading": "Loading profile..."
+  },
+  "subscriptions": {
+    "plans": {
+      "title": "Choose your plan",
+      "description": "Find the perfect plan for your needs",
+      "subtitle": "Your mental wellbeing deserves flexible options. Choose the plan that best suits your needs and start creating a balance between work and your health.",
+      "getplan": "Get plan",
+      "basic": {
+        "name": "Basic",
+        "price": "Free",
+        "subtitle": "Start your journey with no commitment."
+      },
+      "advanced": {
+        "name": "Advanced",
+        "price": "$5.82",
+        "subtitle": "Daily guidance for lasting wellbeing."
+      },
+      "professional": {
+        "name": "Professional (Zen+)",
+        "price": "$17.53",
+        "subtitle": "Complete assistance with expert advice."
+      },
+      "feature": {
+        "1": "Health questionnaire & stress test",
+        "2": "Weekly stress assessment",
+        "3": "Basic stress dashboard",
+        "4": "Manual symptom tracking",
+        "5": "Limited access to articles & videos",
+        "6": "Basic ergonomics reminders",
+        "7": "Everything in Basic",
+        "8": "Biometric stress analysis",
+        "9": "Personalized recommendations",
+        "10": "Guided breathing & exercises",
+        "11": "Active breaks & smart reminders",
+        "12": "Downloadable progress reports",
+        "13": "Full access to all resources",
+        "14": "Chat support",
+        "15": "Everything in Advanced",
+        "16": "Access to certified psychologists",
+        "17": "Online therapy sessions",
+        "18": "Support groups & wellness challenges",
+        "19": "Workload & stress analytics",
+        "20": "Corporate dashboard & reports",
+        "21": "Priority support"
+      }
+    },
+    "purchase": {
+      "title": "Complete your purchase",
+      "description": "You are one step away from improving your wellbeing with NeuroZen",
+      "plan": "Selected plan",
+      "price": "Price",
+      "perMonth": "per month",
+      "paymentInfo": "Payment information",
+      "cardInfo": "Card information",
+      "securePayment": "Secure and encrypted payment",
+      "backToPlans": "Back to plans",
+      "notSpecified": "Plan not specified",
+      "success": "Purchase completed successfully!",
+      "redirecting": "Redirecting to main page...",
+      "form": {
+        "name": "Full name",
+        "namePlaceholder": "John Doe",
+        "lastName": "Last name",
+        "lastNamePlaceholder": "Doe",
+        "email": "Email address",
+        "emailPlaceholder": "your{'@'}email.com",
+        "card": "Card number",
+        "cardPlaceholder": "1234 5678 9012 3456",
+        "expiry": "Expiry date",
+        "expiryPlaceholder": "MM/YY",
+        "cvv": "CVV",
+        "cvvPlaceholder": "123",
+        "submit": "Confirm purchase"
+      }
+    }
+  }
+}
